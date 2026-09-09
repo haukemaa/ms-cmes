@@ -1,0 +1,17 @@
+# Core libraries
+torch==2.2.2
+gpytorch==1.14
+botorch==0.13.0
+numpy>=1.26
+scipy>=1.12
+pyyaml>=6.0
+tqdm>=4.66
+
+# For configuration / command-line parsing
+hydra-core>=1.3
+argparse; python_version < "3.10"
+
+# COCO black-box optimisation benchmark
+cocoex==2.8.1        
+
+

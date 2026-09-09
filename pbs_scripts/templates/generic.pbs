@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -N $job_name
+#PBS -l nodes=1:ppn=$cores,mem=${mem}mb
+#PBS -l walltime=72:00:00
+#PBS -m abe
+#PBS -q ${queue}
+
+cd ~/Downloads
+source ~/miniconda3/etc/profile.d/conda.sh
+conda activate botorch_venv
+
+cd ~/Downloads/mfcmes/experiments
+
+python -u run_benchmark.py --config ${config_path} > ${log_path} 2>&1

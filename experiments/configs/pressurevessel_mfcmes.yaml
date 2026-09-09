@@ -1,0 +1,14 @@
+max_hf_evals: 100
+max_total_evals: 500
+batch_size: 1
+n_init: 10
+n_experiments: 10
+tr_flag: True
+level: weak
+distortion_type: oscillation
+additional_name: std
+device: auto
+dtype: double
+hf_costs: 0.001
+benchmark_name: pressure_vessel
+method: mscmes

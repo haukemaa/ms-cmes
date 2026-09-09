@@ -1,0 +1,17 @@
+max_hf_evals: 200
+max_total_evals: 1200
+batch_size: 5
+n_init: 50
+n_experiments: 5
+tr_flag: True
+level: weak
+distortion_type: oscillation
+additional_name: std
+device: auto
+dtype: double
+cores: 10
+benchmark_name: bbob-constrained
+method: mscmes
+hf_costs: 0.001
+bbob_id: 51
+bbob_dim: 40

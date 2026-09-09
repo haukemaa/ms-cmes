@@ -1,0 +1,15 @@
+max_hf_evals: 500
+max_total_evals: 2000
+batch_size: 10
+n_init: 50
+n_experiments: 10
+tr_flag: True
+level: weak
+distortion_type: oscillation
+additional_name: 1
+device: cpu
+dtype: double
+cores: 20
+hf_costs: 0.001
+benchmark_name: 100dRosenbrock
+method: mscmes
